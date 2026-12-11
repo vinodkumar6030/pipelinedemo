@@ -1,0 +1,11 @@
+sku,item,category,stock,reorder_level,unit_cost
+SKU001,Notebook,Stationery,250,100,35
+SKU002,Ball Pen,Stationery,80,200,8
+SKU003,Stapler,Office,45,20,120
+SKU004,Desk Lamp,Electronics,12,15,650
+SKU005,USB Cable,Electronics,140,50,90
+SKU006,Office Chair,Furniture,8,5,4200
+SKU007,Whiteboard,Office,6,10,1500
+SKU008,Marker,Stationery,300,100,18
+SKU009,Extension Board,Electronics,34,25,380
+SKU010,Filing Cabinet,Furniture,3,4,5600

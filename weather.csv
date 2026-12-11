@@ -1,0 +1,11 @@
+date,city,max_temp_c,min_temp_c,rainfall_mm,condition
+2026-12-01,Hyderabad,29,18,0,Sunny
+2026-12-02,Hyderabad,28,17,0,Sunny
+2026-12-03,Hyderabad,28,18,0,Partly Cloudy
+2026-12-04,Hyderabad,27,19,2.5,Light Rain
+2026-12-05,Hyderabad,26,19,6,Rain
+2026-12-06,Hyderabad,27,17,0,Cloudy
+2026-12-07,Hyderabad,28,16,0,Sunny
+2026-12-08,Hyderabad,29,16,0,Sunny
+2026-12-09,Hyderabad,28,15,0,Clear
+2026-12-10,Hyderabad,28,15,0,Clear
